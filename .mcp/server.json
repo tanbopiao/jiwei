@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.tanbopiao/jiwei",
+  "title": "Jiwei 积微",
+  "description": "Headless MCP for jiwei, a zero-dependency pixel VFX engine: list, describe, simulate, recolor.",
+  "version": "0.1.0",
+  "websiteUrl": "https://gitcode.com/zongyuangen/jiwei",
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/tanbopiao/jiwei/releases/download/mcp-v0.1.0/jiwei-mcp.mcpb",
+      "fileSha256": "e265db97ce56a305855c22478006efc0538b3068fe952117c9be91b08879af85",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/tanbopiao/jiwei",
+    "source": "github"
+  }
+}
