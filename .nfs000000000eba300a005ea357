@@ -1,8 +1,0 @@
-{
-  "name": "jiwei",
-  "version": "0.1.0",
-  "description": "积微 jiwei —— 像素粒子特效引擎，单文件零依赖",
-  "main": "jiwei.js",
-  "type": "commonjs",
-  "license": "MIT"
-}

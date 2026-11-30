@@ -1,8 +1,40 @@
 {
-  "name": "jiwei",
+  "name": "@zongyuanroot/jiwei",
   "version": "0.1.0",
-  "description": "积微 jiwei —— 像素粒子特效引擎，单文件零依赖",
+  "description": "积微 jiwei —— 像素粒子特效引擎，单文件零依赖，支持浏览器一行嵌入与 MCP stdio 无头调用",
   "main": "jiwei.js",
   "type": "commonjs",
-  "license": "MIT"
+  "license": "MIT",
+  "author": "tanbopiao",
+  "keywords": [
+    "pixel",
+    "particles",
+    "vfx",
+    "effects",
+    "canvas",
+    "game",
+    "mcp",
+    "zero-dependency"
+  ],
+  "files": [
+    "jiwei.js",
+    "jiwei-mcp.mjs",
+    "demo.html",
+    "README.md",
+    "LICENSE"
+  ],
+  "bin": {
+    "jiwei-mcp": "./jiwei-mcp.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tanbopiao/jiwei.git"
+  },
+  "homepage": "https://github.com/tanbopiao/jiwei#readme",
+  "bugs": {
+    "url": "https://github.com/tanbopiao/jiwei/issues"
+  },
+  "engines": {
+    "node": ">=16"
+  }
 }
