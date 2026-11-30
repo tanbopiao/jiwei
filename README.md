@@ -1,5 +1,7 @@
 # 积微 jiwei
 
+[![jiwei MCP server](https://glama.ai/mcp/servers/tanbopiao/jiwei/badges/score.svg)](https://glama.ai/mcp/servers/tanbopiao/jiwei)
+
 > **积微者速成，尽小者大** ——《荀子·大略》
 
 像素粒子特效引擎：粒子积微成著，小特效聚成库。单文件、零依赖、纯浏览器 JS，IIFE 直接嵌入网页。
