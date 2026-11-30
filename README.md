@@ -31,6 +31,23 @@
 
 打开 `demo.html` 即可网格预览全部特效，支持全局暂停、镜像、色相换色、重掷种子。
 
+## MCP stdio 服务
+
+`jiwei-mcp.mjs` 提供零依赖 MCP 服务（JSON-RPC 2.0 over stdio，Node 18+），供任何 MCP 客户端无头调用：
+
+```bash
+node jiwei-mcp.mjs
+```
+
+| 工具 | 说明 |
+|---|---|
+| `list_effects` | 列出全部 12 个特效的元信息 |
+| `describe_effect(id)` | 查看单个特效详情 |
+| `simulate_frames(id, frames, seed, mirror, hue_shift)` | 画布桩无头跑帧，返回粒子数与耗时统计 |
+| `hue_shift(hex, deg)` | 对单个颜色做色相旋转 |
+
+适用边界：适合无头验证、元信息查询与换色方案；真实像素渲染仍需浏览器端 `jiwei.js`。
+
 ## 与上游的取舍对比
 
 | | pixelfx（上游） | jiwei（本项目） |
