@@ -73,3 +73,18 @@ node jiwei-mcp.mjs
 ## 许可证
 
 MIT License，见 [LICENSE](LICENSE)。
+
+## MCP Client Configuration
+
+Published on npm as `@zongyuanroot/jiwei`. For MCP clients (Cline, Cherry Studio, Cursor, etc.):
+
+```json
+{
+  "mcpServers": {
+    "jiwei": {
+      "command": "npx",
+      "args": ["-y", "@zongyuanroot/jiwei"]
+    }
+  }
+}
+```
