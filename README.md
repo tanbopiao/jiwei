@@ -3,6 +3,8 @@
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/tanbopiao/jiwei)
 
 [![jiwei MCP server](https://glama.ai/mcp/servers/tanbopiao/jiwei/badges/score.svg)](https://glama.ai/mcp/servers/tanbopiao/jiwei)
+[![jiwei PickAPlugin](https://pickaplugin.com/badge/jiwei.svg)](https://pickaplugin.com/p/jiwei)
+
 
 > **积微者速成，尽小者大** ——《荀子·大略》
 
