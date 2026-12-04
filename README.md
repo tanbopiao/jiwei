@@ -1,5 +1,6 @@
 # 积微 jiwei
 
+[![中文MCP工具目录](https://tanbopiao.github.io/tanbopiao/badge/mcp-mulu.svg)](https://tanbopiao.github.io/tanbopiao/) [![Chinese MCP Directory](https://tanbopiao.github.io/tanbopiao/badge/mcp-mulu-en.svg)](https://tanbopiao.github.io/tanbopiao/en.html)
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/tanbopiao/jiwei)
 
 [![jiwei MCP server](https://glama.ai/mcp/servers/tanbopiao/jiwei/badges/score.svg)](https://glama.ai/mcp/servers/tanbopiao/jiwei)
