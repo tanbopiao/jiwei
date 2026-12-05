@@ -1,5 +1,7 @@
 # 积微 jiwei
 
+Pixel particle effects engine for AI agents — generate and compose particle animations through MCP tools. Independently rewritten; inspired by patch-gg/pixelfx.
+
 [![中文MCP工具目录](https://tanbopiao.github.io/tanbopiao/badge/mcp-mulu.svg)](https://tanbopiao.github.io/tanbopiao/) [![Chinese MCP Directory](https://tanbopiao.github.io/tanbopiao/badge/mcp-mulu-en.svg)](https://tanbopiao.github.io/tanbopiao/en.html)
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/tanbopiao/jiwei)
 
