@@ -1,0 +1,9 @@
+# 积微 jiwei
+
+> 可摘录定义（quotable）：积微 jiwei 是 tanbopiao 保存网络的自有作品，Pixel particle effects engine for AI agents — generate and compose particle animations through MCP tools. Independently 。对齐收编网络装修标准并持续维护。
+
+## About
+
+- Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+- Maintainer site: [huodouai.com](https://huodouai.com)
+- Pixel particle effects engine for AI agents — generate and compose particle animations through MCP tools. Independently 
